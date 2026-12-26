@@ -566,6 +566,11 @@
             .urgence-actions > a { width: 100%; }
         }
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+
+        .service-content > .service-prix { margin-top: 14px; font-size: 1rem; line-height: 1.4; color: var(--text); }
+        .service-prix strong { font-size: 1.1875rem; font-weight: 700; color: var(--primary); white-space: nowrap; }
+        .service-prix span { display: block; margin-top: 2px; font-size: .9375rem; color: var(--text-light); }
+        .prix-note { margin-top: 24px; max-width: 78ch; font-size: .9688rem; line-height: 1.55; color: var(--text-light); }
     </style>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
@@ -978,6 +983,7 @@
                     <div class="service-content">
                         <h3><a href="ouverture-de-porte/">Ouverture de Porte</a></h3>
                         <p>Déblocage d'urgence sans forçage ni dégâts de votre porte d'entrée, garage ou local.</p>
+                        <p class="service-prix">À partir de <strong>110 € TTC</strong><span>Ouverture d'une porte claquée simple</span></p>
                         <ul class="service-features">
                             <li>
                                 Sans dégâts garantis
@@ -1010,6 +1016,7 @@
                     <div class="service-content">
                         <h3><a href="changement-de-serrure/">Changement de Serrure</a></h3>
                         <p>Remplacement de serrure défectueuse, installation cylindre haute sécurité.</p>
+                        <p class="service-prix">À partir de <strong>150 € TTC</strong><span>Remplacement d'un cylindre standard</span></p>
                         <ul class="service-features">
                             <li>
                                 Serrures qualité
@@ -1042,6 +1049,7 @@
                     <div class="service-content">
                         <h3><a href="blindage-de-porte/">Blindage de Porte</a></h3>
                         <p>Installation de portes blindées et renforts de sécurité pour protection optimale.</p>
+                        <p class="service-prix">À partir de <strong>600 € TTC</strong><span>Blindage d'une porte existante</span></p>
                         <ul class="service-features">
                             <li>
                                 Portes haute sécurité
@@ -1074,6 +1082,7 @@
                     <div class="service-content">
                         <h3><a href="depannage-apres-cambriolage/">SOS Cambriolage</a></h3>
                         <p>Serrure forcée après effraction : votre foyer sécurisé de nouveau, prise en charge immédiate.</p>
+                        <p class="service-prix">À partir de <strong>180 € TTC</strong><span>Mise en sécurité provisoire de la porte</span></p>
                         <ul class="service-features">
                             <li>
                                 Diagnostic gratuit
@@ -1106,6 +1115,7 @@
                     <div class="service-content">
                         <h3><a href="serrurerie-pour-commerces/">Serrurerie Commerciale</a></h3>
                         <p>Votre commerce rouvre au plus vite : rideaux métalliques, solutions de sécurité pour locaux professionnels, intervention prioritaire 7j/7.</p>
+                        <p class="service-prix">À partir de <strong>240 € TTC</strong><span>Déblocage d'un rideau métallique, hors pièces</span></p>
                         <ul class="service-features">
                             <li>
                                 Solutions adaptées
@@ -1138,6 +1148,7 @@
                     <div class="service-content">
                         <h3><a href="installation-de-verrous/">Installation de Verrous</a></h3>
                         <p>Pose de verrous, chaînes de portes et fermetures de sécurité qualité.</p>
+                        <p class="service-prix">À partir de <strong>180 € TTC</strong><span>Pose d'un verrou simple</span></p>
                         <ul class="service-features">
                             <li>
                                 Produits certifiés
@@ -1158,6 +1169,7 @@
                     </div>
                 </div>
             </div>
+            <p class="prix-note">Prix de départ, en journée et en semaine. L'horaire, la distance, l'accès et les pièces peuvent le faire monter. Le prix exact vous est annoncé avant le début du travail.</p>
         </div>
     </section>
 
